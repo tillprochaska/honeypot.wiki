@@ -1,3 +1,3 @@
-Sophie:Lage
-Trotula:Witten
-Margaret:Köln
+* Sophie:Lage
+* Trotula:Witten
+* Margaret:Köln
