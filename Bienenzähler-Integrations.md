@@ -1,5 +1,5 @@
 Jeder  Bienenzähler braucht drei Particle-Integrations:
-Bienen_Starts, Biebnen_Landungen und Bienen_unterwegs.
+Bienen_Starts, Bienen_Landungen und Bienen_unterwegs.
 
 Wird gesendet als JSON
 
