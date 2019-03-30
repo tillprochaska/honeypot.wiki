@@ -1,5 +1,5 @@
 Zu diesen Uhrzeiten twittern die Bienenstände automatisch.
-|Köln |Lage|Witten|
+| Köln | Lage| Witten |
 |-----|----|------|
 | 9:10| 9:40|10:10|
 |14:10|14:40|15:10|
