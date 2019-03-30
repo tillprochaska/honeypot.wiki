@@ -1,4 +1,4 @@
-Zu diesen Uhrzeiten twittern die Bienenstände automatisch.
+Zu diesen Uhrzeiten twittern die Bienenstände automatisch, im testmodus unter @bltest3.
 
 | Köln | Lage| Witten |
 |-----|-----|------|
