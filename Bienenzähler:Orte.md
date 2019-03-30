@@ -1,3 +1,3 @@
 Sophie:Lage
-Trotulka:Witten
+Trotula:Witten
 Margaret:Köln
